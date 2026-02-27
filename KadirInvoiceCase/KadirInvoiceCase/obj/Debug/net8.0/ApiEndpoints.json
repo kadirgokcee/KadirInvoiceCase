@@ -1,0 +1,134 @@
+[
+  {
+    "ContainingType": "KadirInvoiceCase.Controllers.InvoiceController",
+    "Method": "CustomerSave",
+    "RelativePath": "api/Invoice/CustomerSave",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "input",
+        "Type": "KadirInvoiceCase.Models.Customer",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "KadirInvoiceCase.Controllers.InvoiceController",
+    "Method": "GetCustomers",
+    "RelativePath": "api/Invoice/GetCustomers",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "KadirInvoiceCase.Controllers.InvoiceController",
+    "Method": "GetDashboardStats",
+    "RelativePath": "api/Invoice/GetDashboardStats",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "KadirInvoiceCase.Controllers.InvoiceController",
+    "Method": "GetInvoiceById",
+    "RelativePath": "api/Invoice/GetInvoiceById",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "KadirInvoiceCase.Controllers.InvoiceController",
+    "Method": "InvoiceDelete",
+    "RelativePath": "api/Invoice/InvoiceDelete",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "KadirInvoiceCase.Controllers.InvoiceController",
+    "Method": "InvoiceList",
+    "RelativePath": "api/Invoice/InvoiceList",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "customerId",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "KadirInvoiceCase.Controllers.InvoiceController",
+    "Method": "InvoiceSave",
+    "RelativePath": "api/Invoice/InvoiceSave",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "input",
+        "Type": "KadirInvoiceCase.Models.Invoice",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "KadirInvoiceCase.Controllers.InvoiceController",
+    "Method": "InvoiceUpdate",
+    "RelativePath": "api/Invoice/InvoiceUpdate",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "input",
+        "Type": "KadirInvoiceCase.Models.Invoice",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "KadirInvoiceCase.Controllers.InvoiceController",
+    "Method": "Login",
+    "RelativePath": "api/Invoice/Login",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "input",
+        "Type": "KadirInvoiceCase.Models.User",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
